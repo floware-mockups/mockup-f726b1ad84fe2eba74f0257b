@@ -1,0 +1,263 @@
+{
+  "title": "Monitoraggio dei consumi energetici",
+  "description": "Controlla l’andamento mensile dei consumi degli edifici pubblici inventati e individua le strutture da approfondire.",
+  "accent": "emerald",
+  "pages": [
+    {
+      "id": "andamento-mensile",
+      "title": "Andamento mensile",
+      "description": "Confronta i consumi per edificio e mese; gli indicatori riepilogano le misure registrate.",
+      "metrics": [
+        {
+          "label": "Consumo totale",
+          "value": "18.460 kWh"
+        },
+        {
+          "label": "Edifici monitorati",
+          "value": "8"
+        },
+        {
+          "label": "Media per edificio",
+          "value": "2.308 kWh"
+        },
+        {
+          "label": "Misure registrate",
+          "value": "8"
+        }
+      ],
+      "columns": [
+        "Edificio",
+        "Mese",
+        "Consumo (kWh)",
+        "Classe di consumo"
+      ],
+      "rows": [
+        [
+          "Palazzo Lumo",
+          "05/2025",
+          "2.840",
+          "Alto"
+        ],
+        [
+          "Scuola Vela",
+          "05/2025",
+          "2.460",
+          "Medio"
+        ],
+        [
+          "Biblioteca Nubi",
+          "05/2025",
+          "1.720",
+          "Medio"
+        ],
+        [
+          "Centro Arco",
+          "05/2025",
+          "2.310",
+          "Medio"
+        ],
+        [
+          "Palestra Riva",
+          "05/2025",
+          "2.950",
+          "Alto"
+        ],
+        [
+          "Archivio Brina",
+          "05/2025",
+          "1.380",
+          "Basso"
+        ],
+        [
+          "Officina Timo",
+          "05/2025",
+          "2.180",
+          "Medio"
+        ],
+        [
+          "Sala Quarzo",
+          "05/2025",
+          "2.620",
+          "Alto"
+        ]
+      ],
+      "form": [
+        "Edificio",
+        "Mese",
+        "Consumo (kWh)",
+        "Classe di consumo"
+      ]
+    },
+    {
+      "id": "serie-storiche",
+      "title": "Serie storiche",
+      "description": "Consulta le rilevazioni mensili per riconoscere variazioni e tendenze nel tempo.",
+      "metrics": [
+        {
+          "label": "Mesi rilevati",
+          "value": "8"
+        },
+        {
+          "label": "Consumo totale",
+          "value": "17.890 kWh"
+        },
+        {
+          "label": "Variazione media",
+          "value": "−2,1%"
+        },
+        {
+          "label": "Edifici inclusi",
+          "value": "4"
+        }
+      ],
+      "columns": [
+        "Edificio",
+        "Mese",
+        "Consumo (kWh)",
+        "Variazione mensile"
+      ],
+      "rows": [
+        [
+          "Palazzo Lumo",
+          "01/2025",
+          "2.980",
+          "+1,4%"
+        ],
+        [
+          "Palazzo Lumo",
+          "02/2025",
+          "2.860",
+          "−4,0%"
+        ],
+        [
+          "Scuola Vela",
+          "01/2025",
+          "2.520",
+          "+0,8%"
+        ],
+        [
+          "Scuola Vela",
+          "02/2025",
+          "2.410",
+          "−4,4%"
+        ],
+        [
+          "Biblioteca Nubi",
+          "01/2025",
+          "1.790",
+          "+2,3%"
+        ],
+        [
+          "Biblioteca Nubi",
+          "02/2025",
+          "1.680",
+          "−6,1%"
+        ],
+        [
+          "Centro Arco",
+          "01/2025",
+          "2.390",
+          "+1,7%"
+        ],
+        [
+          "Centro Arco",
+          "02/2025",
+          "2.260",
+          "−5,4%"
+        ]
+      ],
+      "form": [
+        "Edificio",
+        "Mese",
+        "Consumo (kWh)",
+        "Variazione mensile"
+      ]
+    },
+    {
+      "id": "verifica-soglie",
+      "title": "Verifica delle soglie",
+      "description": "Esamina gli edifici con consumi elevati e registra le verifiche di approfondimento.",
+      "metrics": [
+        {
+          "label": "Sopra soglia",
+          "value": "3"
+        },
+        {
+          "label": "Da verificare",
+          "value": "2"
+        },
+        {
+          "label": "Verifiche completate",
+          "value": "4"
+        },
+        {
+          "label": "Soglia di riferimento",
+          "value": "2.500 kWh"
+        }
+      ],
+      "columns": [
+        "Edificio",
+        "Mese",
+        "Consumo (kWh)",
+        "Esito verifica"
+      ],
+      "rows": [
+        [
+          "Palazzo Lumo",
+          "05/2025",
+          "2.840",
+          "Da verificare"
+        ],
+        [
+          "Scuola Vela",
+          "05/2025",
+          "2.460",
+          "Regolare"
+        ],
+        [
+          "Palestra Riva",
+          "05/2025",
+          "2.950",
+          "Da verificare"
+        ],
+        [
+          "Sala Quarzo",
+          "05/2025",
+          "2.620",
+          "Regolare"
+        ],
+        [
+          "Palazzo Lumo",
+          "04/2025",
+          "2.710",
+          "Verificato"
+        ],
+        [
+          "Palestra Riva",
+          "04/2025",
+          "2.880",
+          "Verificato"
+        ],
+        [
+          "Sala Quarzo",
+          "04/2025",
+          "2.540",
+          "Verificato"
+        ],
+        [
+          "Scuola Vela",
+          "04/2025",
+          "2.390",
+          "Verificato"
+        ]
+      ],
+      "form": [
+        "Edificio",
+        "Mese",
+        "Consumo (kWh)",
+        "Esito verifica"
+      ]
+    }
+  ],
+  "layout": "cruscotto"
+}
